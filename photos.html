@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="qwerty.html">
+<title>Фотографии</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fff8fc;
+    margin: 0;
+    padding: 0;
+    color: #47216b;
+  }
+
+  header {
+    text-align: center;
+    padding: 25px 0;
+    background: linear-gradient(90deg, #c299ff, #a46cff);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  }
+
+  main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    background: rgba(255, 245, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  }
+
+  main p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .photo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .photo-grid img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    cursor: pointer;
+  }
+
+  .photo-grid img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  @media (max-width: 600px) {
+    .photo-grid img {
+      width: 45%;
+      height: auto;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Фотографии 📸</h1>
+</header>
+<main>
+  <p>Мои любимые фотографии и моменты жизни:</p>
+  <div class="photo-grid">
+    <img src="img/img photo/photo_5298920931302963349_y.jpg" alt="Фото 1">
+    <img src="img/img photo/photo_5326036515836524722_y.jpg" alt="Фото 2">
+    <img src="img/img photo/photo_5215202599840640417_y.jpg" alt="Фото 3">
+    <img src="img/img photo/photo_5438649476005884852_y.jpg" alt="Фото 4">
+    <img src="img/img photo/photo_5438649476005884893_y.jpg" alt="Фото 5">
+    <img src="img/img photo/photo_5438649476005884976_y.jpg" alt="Фото 6">
+  </div>
+</main>
+</body>
+</html>
+

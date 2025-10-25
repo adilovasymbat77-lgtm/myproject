@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="qwerty.html">
+<title>Кулинария</title>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f3e6ff, #e0c4ff);
+    margin: 0;
+    padding: 0;
+    color: #47216b;
+}
+header {
+    text-align: center;
+    padding: 25px 0;
+    background: linear-gradient(90deg, #c299ff, #a46cff);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+main {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255, 245, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+main p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+ul li {
+    background: #ffe5c4; /* нежно-оранжевый */
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s forwards;
+}
+ul li:nth-child(1) { animation-delay: 0.1s; }
+ul li:nth-child(2) { animation-delay: 0.2s; }
+ul li:nth-child(3) { animation-delay: 0.3s; }
+ul li:nth-child(4) { animation-delay: 0.4s; }
+ul li:nth-child(5) { animation-delay: 0.5s; }
+ul li:nth-child(6) { animation-delay: 0.6s; }
+ul li:nth-child(7) { animation-delay: 0.7s; }
+ul li:nth-child(8) { animation-delay: 0.8s; }
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    background: #ffd2a6;
+}
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 500px) {
+    ul li { width: 100%; text-align: center; }
+}
+a { text-decoration: none; color: inherit; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Кулинария 🍰</h1>
+</header>
+<main>
+  <p>Мои любимые рецепты — пиццы, пироги, тирамису и куриные блюда. Нажмите на рецепт, чтобы посмотреть инструкцию:</p>
+  <ul>
+    <li><a href="recipes/lagman.html">Лагман</a></li>
+    <li><a href="recipes/pepperoni.html">Пепперони Пицца</a></li>
+    <li><a href="recipes/four_cheese.html">Пицца Четыре Сыра</a></li>
+    <li><a href="recipes/manty.html">Манты</a></li>
+    <li><a href="recipes/chocolate_cake.html">Шоколадный Пирог</a></li>
+    <li><a href="recipes/tiramisu.html">Тирамису классический</a></li>
+    <li><a href="recipes/plov.html">Плов</a></li>
+    <li><a href="recipes/pelmeni.html">Cуп с пельменями</a></li>
+  </ul>
+</main>
+</body>
+</html>
+
+

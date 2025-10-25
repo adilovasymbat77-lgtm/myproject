@@ -1,0 +1,86 @@
+/* Общий фон и шрифт для всех рецептов */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f3e6ff, #e0c4ff);
+    margin: 0;
+    padding: 0;
+    color: #47216b;
+}
+
+/* Заголовок страницы */
+header {
+    text-align: center;
+    padding: 25px 0;
+    background: linear-gradient(90deg, #c299ff, #a46cff);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Основной контент */
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255, 245, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Анимация появления */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Заголовки внутри main */
+main h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #7a42f5;
+}
+
+/* Списки ингредиентов и шагов */
+ul, ol {
+    max-width: 500px;
+    margin: 10px auto 20px auto;
+    padding: 0 20px;
+}
+ul li, ol li {
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    background: #ffe5c4; /* нежно-оранжевый */
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    font-size: 16px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+/* Наведение на элемент списка */
+ul li:hover, ol li:hover {
+    transform: translateY(-3px);
+    background: #ffd2a6;
+}
+
+/* Иконки еды рядом с заголовками */
+header h1::before {
+    content: "🍽️ ";
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 500px) {
+    main {
+        padding: 20px 15px;
+    }
+    ul li, ol li {
+        width: 100%;
+        text-align: center;
+    }
+}

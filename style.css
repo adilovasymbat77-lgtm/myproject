@@ -1,0 +1,126 @@
+/* Общие настройки */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faf7fd;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #d8b7ff; /* нежно-сиреневый */
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+/* Меню */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 35px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  text-decoration: underline;
+}
+
+/* Основной контент */
+main {
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+main h2 {
+  color: #49216b;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+main p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Кнопки */
+button {
+  background-color: #d8b7ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #c59eff;
+}
+
+/* Списки */
+ul {
+  text-align: left;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+li {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+/* Footer */
+footer {
+  background-color: #f1e4ff;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 40px;
+  border-top: 1px solid #d8b7ff;
+}
+
+/* Изображения */
+img {
+  border-radius: 10px;
+  margin: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Текстовые области */
+textarea {
+  width: 90%;
+  max-width: 600px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}

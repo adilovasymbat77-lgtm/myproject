@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="qwerty.html">
+<title>Мои языки</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f9f0ff, #fff0f5, #e6f0ff);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  header {
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+    background: linear-gradient(90deg, #7a42f5, #c299ff);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 32px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+  }
+
+  main {
+    max-width: 700px;
+    width: 90%;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  main p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #333;
+  }
+
+  .language-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .language-buttons button {
+    background: linear-gradient(135deg, #7a42f5, #d6b3ff);
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 18px 36px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  }
+
+  .language-buttons button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #c299ff, #7a42f5);
+  }
+
+  @media (max-width: 500px) {
+    .language-buttons {
+      flex-direction: column;
+    }
+    .language-buttons button {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Мои языки </h1>
+  </header>
+
+  <main>
+    <p>Здесь собраны языки, которые я изучаю. Выберите язык, чтобы увидеть новые слова:</p>
+    <div class="language-buttons">
+      <button onclick="location.href='english.html'">Английский 🇬🇧</button>
+      <button onclick="location.href='german.html'">Немецкий 🇩🇪</button>
+    </div>
+  </main>
+</body>
+</html>
+

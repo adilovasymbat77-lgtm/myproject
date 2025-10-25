@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="qwerty.html">
+  <title>Английский 🇬🇧</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #00247D, #FFFFFF, #CF142B);
+      background-size: 300% 300%;
+      animation: gradient 8s ease infinite;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.8);
+      text-align: center;
+      padding: 15px 0;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    main {
+      max-width: 750px;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      margin: 0;
+      color: #00247D;
+      font-size: 28px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: #f2f0ff;
+      margin: 8px 0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    li:hover {
+      background: #e1deff;
+      transform: translateX(4px);
+    }
+
+    .add-word {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #b0a0ff;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    button {
+      background: #00247D;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #CF142B;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #00247D;
+      font-weight: bold;
+      background: #d6e0ff;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    a.back:hover {
+      background: #cf142b;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Английский with well!</h1></header>
+
+  <main>
+    <p>✨ Новые слова, которые я выучила:</p>
+    <ul id="word-list">
+      <li><b>Dream</b> — мечта</li>
+      <li><b>Inspire</b> — вдохновлять</li>
+      <li><b>Faith</b> — вера</li>
+      <li><b>Brave</b> — смелый</li>
+      <li><b>Kindness</b> — доброта</li>
+      <li><b>Hope</b> — надежда</li>
+      <li><b>Believe</b> — верить</li>
+      <li><b>Journey</b> — путешествие</li>
+      <li><b>Success</b> — успех</li>
+      <li><b>Freedom</b> — свобода</li>
+      <li><b>Peace</b> — мир</li>
+      <li><b>Light</b> — свет</li>
+      <li><b>Truth</b> — истина</li>
+      <li><b>Heart</b> — сердце</li>
+      <li><b>Strong</b> — сильный</li>
+    </ul>
+
+    <div class="add-word">
+      <input type="text" id="english-word" placeholder="English word">
+      <input type="text" id="translation" placeholder="Перевод">
+      <button onclick="addWord()">Добавить</button>
+    </div>
+
+    <a href="languages.html" class="back">← Назад к языкам</a>
+  </main>
+
+  <footer>Symbat | Writer & Learner 🌸</footer>
+
+  <script>
+    const wordList = document.getElementById("word-list");
+    const engInput = document.getElementById("english-word");
+    const translationInput = document.getElementById("translation");
+
+    // Загружаем слова из localStorage
+    window.onload = function() {
+      const savedWords = JSON.parse(localStorage.getItem("englishWords")) || [];
+      savedWords.forEach(word => addWordToList(word.english, word.translation, false));
+    }
+
+    function addWord() {
+      const english = engInput.value.trim();
+      const translation = translationInput.value.trim();
+
+      if (!english || !translation) return alert("Введите слово и перевод 💬");
+
+      addWordToList(english, translation, true);
+      engInput.value = "";
+      translationInput.value = "";
+    }
+
+    function addWordToList(english, translation, save) {
+      const li = document.createElement("li");
+      li.innerHTML = `<b>${english}</b> — ${translation}`;
+      wordList.appendChild(li);
+
+      if (save) {
+        const words = JSON.parse(localStorage.getItem("englishWords")) || [];
+        words.push({ english, translation });
+        localStorage.setItem("englishWords", JSON.stringify(words));
+      }
+    }
+  </script>
+</body>
+</html>
